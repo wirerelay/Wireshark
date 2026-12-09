@@ -20,7 +20,7 @@ Wireshark is a packet analyzer for Windows: it captures traffic from a network a
 | **Size** | 93.4 MB |
 | **SHA-256** | published in the release assets (`SHA256SUMS.txt`) |
 
-## What it does
+## Description
 
 The program listens on a selected interface and writes every frame it sees into a capture buffer. Each frame is dissected field by field: Ethernet, IP, TCP or UDP, then the application protocol on top. The packet list, the detail tree and the byte view stay linked, so clicking a field highlights the matching bytes.
 

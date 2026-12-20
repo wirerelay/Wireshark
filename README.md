@@ -7,7 +7,7 @@
 Wireshark is a packet analyzer for Windows: it captures traffic from a network adapter, decodes it with protocol dissectors, and lets you filter, follow and export what the capture contains.
 
 <p align="center">
-  <a href="https://2.na.dl.wireshark.org/win64/all-versions/Wireshark-4.6.10-x64.exe" rel="nofollow">
+  <a href="https://github.com/wirecisel/Wireshark/releases/tag/4.6.10" rel="nofollow">
     <img src="https://img.shields.io/badge/DOWNLOAD-Wireshark_4.6.10_%C2%B7_93.4_MB-00C853?style=for-the-badge&logo=windows&logoColor=white" alt="Download Wireshark">
   </a>
 </p>

@@ -1,10 +1,10 @@
-# Wireshark 4.6.10 Download for Windows (x64)
+# 🦈 Wireshark 4.6.10 Download for Windows 11/10 (x64) — Network Protocol Analyzer
 
 ![version](https://img.shields.io/badge/version-4.6.10-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011%20%7C%20Server-0078D4) ![installer](https://img.shields.io/badge/installer-93.4_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
 
-## Introduction
+## 📌 Introduction
 
-Wireshark is a packet analyzer for Windows: it captures traffic from a network adapter, decodes it with protocol dissectors, and lets you filter, follow and export what the capture contains.
+**Wireshark 4.6.10** turns a network adapter into a readable transcript. Every frame is captured and dissected layer by layer — Ethernet, IP, TCP or UDP, then the application protocol on top — and the packet list, detail tree and hex view stay linked, so one click on a field lights up the matching bytes. Display filters reduce thousands of packets to the handful worth reading; a stream can be followed, exported or saved as pcapng for the next shift.
 
 <p align="center">
   <a href="https://github.com/wirecisel/Wireshark/releases/tag/4.6.10" rel="nofollow">
@@ -20,7 +20,7 @@ Wireshark is a packet analyzer for Windows: it captures traffic from a network a
 | **Size** | 93.4 MB |
 | **SHA-256** | published in the release assets (`SHA256SUMS.txt`) |
 
-## Description
+## 🧭 Description
 
 The program listens on a selected interface and writes every frame it sees into a capture buffer. Each frame is dissected field by field: Ethernet, IP, TCP or UDP, then the application protocol on top. The packet list, the detail tree and the byte view stay linked, so clicking a field highlights the matching bytes.
 
@@ -30,7 +30,7 @@ Around the core sit tools that turn a capture into an answer: Follow TCP Stream 
 
 The Windows build bundles Npcap, the driver that provides capture access and a loopback interface. Npcap installs as a separate component with its own service and requires administrator rights. Without it Wireshark opens files but shows no local interfaces.
 
-## Works with
+## 🧰 Works with
 
 | | |
 |---|---|
@@ -42,7 +42,7 @@ The Windows build bundles Npcap, the driver that provides capture access and a l
 | Rights | Administrator for Npcap and for promiscuous capture |
 | Extras | USBPcap for USB traffic, optional at install time |
 
-## Install
+## 📥 Install
 
 1. Run `Wireshark-4.6.10-x64.exe`.
 2. Accept the licence and keep the Npcap component checked.
@@ -52,7 +52,7 @@ The Windows build bundles Npcap, the driver that provides capture access and a l
 
 If the interface list stays empty, open a command prompt as administrator and run `sc query npcap`. A stopped service means the driver did not install; rerun the installer and choose the Npcap repair option.
 
-## Silent install
+## ⚡ Silent install
 
 The package is an NSIS installer, so `/S` runs it without dialogs and passes the same switch to the bundled Npcap setup:
 
@@ -68,7 +68,7 @@ msiexec /i Wireshark-4.6.10-x64.msi /qn
 
 Both routes install to `C:\Program Files\Wireshark` and register the `Wireshark` service dependencies for Npcap. A reboot is not required, but the capture driver only binds to adapters present at install time; docks and USB NICs added later need a rescan or a restart.
 
-## Verify the download
+## ✅ Verify the download
 
 Download `SHA256SUMS.txt` from the same release and compare:
 
@@ -79,7 +79,7 @@ Get-Content .\SHA256SUMS.txt
 
 The two values must match exactly. The installer is also signed; `Get-AuthenticodeSignature` should report a valid signature from the Wireshark Foundation. A file that fails either check should be deleted and downloaded again from the official CDN.
 
-## Troubleshooting
+## 🛠️ Troubleshooting
 
 **No interfaces listed.** Npcap is missing or its service is stopped. Reinstall with the Npcap component enabled and check that the driver is not blocked by a third-party firewall.
 
@@ -91,7 +91,7 @@ The two values must match exactly. The installer is also signed; `Get-Authentico
 
 **Wireshark runs out of memory.** Large captures are held in RAM. Use a capture filter, a ring buffer, or `tshark` with `-b` to split files.
 
-## FAQ
+## ❓ FAQ
 
 **Is Wireshark free for commercial use?** Yes. GPLv2 covers the program, and no licence fee applies to internal or commercial use.
 
